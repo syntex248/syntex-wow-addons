@@ -12,6 +12,7 @@ Keine Installation von Python, Node oder Runtimes nötig — läuft direkt unter
 
 ## Funktionen
 
+- **Installations-Assistent mit Desktop-Verknüpfungs-Wahl:** Beim ersten Start entscheidest du selbst, ob der Launcher in `AppData` installiert werden und eine Desktop- / Startmenü-Verknüpfung erhalten soll (auch direkt portabel nutzbar oder jederzeit in den Einstellungen umschaltbar).
 - **Vollautomatisches Launcher-Self-Update:** Prüft bei jedem Start direkt auf neue GitHub Releases (`syntex248/syntex-wow-addons`), lädt neuere Versionen selbstständig herunter, ersetzt die laufende `.exe` und startet sich automatisch neu (optional in den Einstellungen umschaltbar).
 - **Eigene Addon-Download-URL:** In diesem GitHub-Repository liegt **nur der Launcher**. Deine eigene Addon-Quelle (`manifest.json` URL oder lokaler/Netzwerk-Pfad) trägst du direkt im Launcher unter **Einstellungen** ein.
 - **Automatische WoW-Pfad-Erkennung:** Findet `World of Warcraft\_forever_\Interface\AddOns` automatisch (auch manuell wählbar).
